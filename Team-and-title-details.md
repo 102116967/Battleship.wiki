@@ -1,4 +1,5 @@
 **Team and title details **
+
 Team members
 * Jess (102111467)
 * Elvis (102569846)
@@ -8,6 +9,7 @@ Team members
 
 **Title of the game**
 _Battleships _
+
 ![](https://i.ytimg.com/vi/1w6wt2uS8To/hqdefault.jpg)
 
 
