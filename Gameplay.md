@@ -4,10 +4,10 @@ Aim of the game: sink all of the opponent’s ships
 
 Setup of the game:
 * Each player begins with five ships
-* Two ships with three holes
-* One ship with two holes
-* One ship with four holes
-* One ship with five holes
+*      Two ships with three holes
+*      One ship with two holes
+*      One ship with four holes
+*      One ship with five holes
 * Each player places the ships randomly on an x and y grid (x being A-J) (y being 1 - 10)
 * Each player has a collection of white (incorrect guesses) and red pegs (correct guesses)
 * Each player has flat grid for their own ships and a vertical grid for their guesses
