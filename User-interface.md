@@ -1,1 +1,4 @@
-.
+![](https://i.postimg.cc/BntnsN54/GameFlow.png)
+
+The intro screen would be a cut scene trailer of the game, showing off the military like nature of the game.
+The main menu would give the users a list of options which the users would choose, these options include start, settings quit. The In-Game would be the actual playing of the game where the players would place ships on a grid map and take turns shooting each others ships. While the high score would be tally of how much ships hit.etc. Finally once the game is over the closing credits would appear giving the player some background detail of the game and ultimately drawing the game to a end. 
