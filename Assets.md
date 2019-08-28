@@ -1,5 +1,3 @@
-_Assets_
-
 **Sprites**
 * Grid Sprite
 * Battleships Sprite
