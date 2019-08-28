@@ -1,1 +1,5 @@
-![](https://www.rctoyworld.co.uk/ekmps/shops/rctoyworld/images/BATTLESHIP-BOARD-GAME-[2]-157017-p.jpg)![](https://i.pinimg.com/originals/66/69/35/666935bfb67f42998fccf7c0b1190685.jpg).
+Battleships is a strategy based game, where players guess the location of the ships. It is played on grids which on top of them is located a different types of ships. It is often played by two players and players every turn take shots at others ships. The target platform for this type of game is Ages 8 to Adult and it is strictly a two player game. 
+![](https://www.rctoyworld.co.uk/ekmps/shops/rctoyworld/images/BATTLESHIP-BOARD-GAME-[2]-157017-p.jpg)
+
+The visual style of this game as stated above is a militaristic grid type game, with different types of ships. The audio style would also be martial like with sound effects for the shots, battleship movement and collisions. Further audio may include war like starting screen music as well as the background music.
+![](https://i.pinimg.com/originals/66/69/35/666935bfb67f42998fccf7c0b1190685.jpg)
