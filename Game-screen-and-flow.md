@@ -1,1 +1,3 @@
 ![](https://i.postimg.cc/BntnsN54/GameFlow.png)
+
+The game begins by showing an intro and then allowing the user to go to the main menu from the intro. From the menu, the user can change any options that they wish like Volume, Brightness, the number of players, language, etc. From there or the menu the user can go in-game where they play against a CPU or against a person. After the game the user is able to see their high score and whether they got higher. Finally, the last screen to be shown in the game credits. 
